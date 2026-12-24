@@ -2,4 +2,9 @@
 name = "backend"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "fastapi>=0.168.4",
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.4",
+    "uvicorn[standard]>=0.58.0",
+]
